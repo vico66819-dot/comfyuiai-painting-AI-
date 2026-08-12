@@ -1,8 +1,5 @@
 # ComfyUI 新手调参避坑指南 / ComfyUI Beginner's Guide: Common Pitfalls
 
-> Notes from a vocational school student who started ComfyUI during summer break and hit a bunch of pitfalls.
-> Hope this helps other beginners who are confused by all the parameters.
-
 ---
 
 ## 中文版
